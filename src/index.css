@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,450&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    background-color: #F4F2EF;
+    color: #1A1A1A;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom editorial radial dot background */
+.editorial-dots {
+  background-image: radial-gradient(rgba(26, 26, 26, 0.08) 0.75px, transparent 0.75px);
+  background-size: 20px 20px;
+}
+

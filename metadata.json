@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: BioVisForge 2026",
+  "description": "An autonomous AI scientist co-pilot and infinite spatial designer that transforms raw experimental data and outlines into publication-ready, journal-aligned scientific visual assets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
